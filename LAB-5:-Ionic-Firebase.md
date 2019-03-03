@@ -45,16 +45,17 @@ These methods do basic validations on the parameters/arguments/data ( whether em
 3) Reading the items present in the user specific collection to retrieve previously stored local notification details.
 ![](https://github.com/sindhusha-t/ASE-Lab-Assignments/raw/master/LAB-5/Ionic-Firebase/Screenshots/Database.png)
 ![](https://github.com/sindhusha-t/ASE-Lab-Assignments/raw/master/LAB-5/Ionic-Firebase/Screenshots/Display%20Notifications.png)
+![](https://github.com/sindhusha-t/ASE-Lab-Assignments/raw/master/LAB-5/Ionic-Firebase/Screenshots/Displayying%20Notifs.png)
 
 ### Task-4: Deploying the application in android/ionic/web:
 1) Deployed the Ionic Application in Ionic Lab
 ![](https://github.com/sindhusha-t/ASE-Lab-Assignments/raw/master/LAB-5/Ionic-Firebase/Screenshots/Ionic%20Lab.png)
 
 ### Conclusion:
-We have learnt how to store user authentication details in firebase and how to use the tools and methods provided by firebase.
-We have learnt how to add notifications to the devices.
-We have also learnt how to store user specific details and retrieve them when needed using firebase real time database and storage. 
+1) We have learnt how to store user authentication details in firebase and how to use the tools and methods provided by firebase.
+2) We have learnt how to add notifications to the devices.
+3) We have also learnt how to store user specific details and retrieve them when needed using firebase real time database and storage. 
 
 ### Task Responsibilities:
-Sindhusha Tiyyagura: Basic Authentication using Firebase, Adding Local Notifications using ionic plugin.
-Pradeepika Kolluru: Storing user notification details to firebase database and showing user previously saved notifications when user logs into his account.
+1) Sindhusha Tiyyagura: Basic Authentication using Firebase, Adding Local Notifications using ionic plugin.
+2) Pradeepika Kolluru: Storing user notification details to firebase database and showing user previously saved notifications when user logs into his account.
