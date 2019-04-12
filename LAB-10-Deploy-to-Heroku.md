@@ -46,4 +46,4 @@ Credentials:
 We have learnt how to deploy an application in heroku.
 
 ### Deployment link:
-https://ase-lab-10.herokuapp.com/users/login
+https://ase-lab-10.herokuapp.com
